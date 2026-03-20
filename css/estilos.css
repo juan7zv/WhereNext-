@@ -1,0 +1,606 @@
+/* Configuración inicial y paleta de colores */
+
+/* Importar fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+/* Fondo crema cálido: ni blanco ni oscuro, acogedor */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #faf5ef;
+    color: #2f3e46;
+    line-height: 1.7;
+}
+
+/* Contenedor */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Layout moderno con logo y buscador */
+header {
+    background-color: #264653;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Sección del Logo */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo-img {
+    height: 60px;
+    width: auto;
+    transition: transform 0.3s;
+}
+
+.logo-area:hover .logo-img {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+.logo-text h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e9c46a;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.logo-text p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 300;
+}
+
+/* Buscador */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #2a9d8f;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    width: 250px;
+    transition: all 0.3s;
+    outline: none;
+}
+
+.search-input:focus {
+    background: white;
+    color: #264653;
+    width: 300px;
+    box-shadow: 0 0 15px rgba(42, 157, 143, 0.4);
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    background: #e76f51;
+    border: none;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background: #f4a261;
+}
+
+/* Teal medio, vibrante */
+nav {
+    background-color: #2a9d8f;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 15px 22px;
+    display: block;
+    transition: all 0.3s;
+}
+
+/* Hover: fondo más oscuro + borde inferior dorado */
+nav ul li a:hover {
+    color: #e9c46a;
+}
+
+/* Clase para la Página Activa (Donde está el usuario) */
+.nav-active {
+    background-color: rgba(38, 70, 83, 0.2);
+    border-bottom: 4px solid #e9c46a;
+}
+
+.nav-active:hover {
+    border-bottom: 4px solid #e9c46a !important;
+}
+
+/* Hero (portada) */
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Capa degradada oscura sobre la imagen */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(38, 70, 83, 0.2),
+            rgba(38, 70, 83, 0.75));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-overlay h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.4);
+    letter-spacing: 2px;
+}
+
+.hero-overlay p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.4);
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* Secciones */
+section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Títulos de sección: teal oscuro */
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #264653;
+    margin-bottom: 10px;
+}
+
+/* Línea decorativa dorada debajo de los títulos */
+section h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #e9c46a, #f4a261);
+    margin: 12px auto 30px auto;
+    border-radius: 2px;
+}
+
+/* Subtítulos: teal medio */
+section h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2a9d8f;
+    margin-bottom: 12px;
+}
+
+/* Tarjetas (cards) */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    padding: 10px 0;
+}
+
+/* Tarjetas con sombra cálida */
+.card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 3px 18px rgba(38, 70, 83, 0.1);
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    border-bottom: 4px solid #2a9d8f;
+}
+
+/* Hover: se eleva + sombra más fuerte */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(38, 70, 83, 0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 18px 0 8px 0;
+    color: #264653;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 0.92rem;
+    color: #5a7a84;
+    margin-bottom: 18px;
+    padding: 0 18px;
+    font-weight: 300;
+}
+
+/* Botón terracota: cálido y llamativo */
+.card a {
+    display: inline-block;
+    background: linear-gradient(135deg, #e76f51, #f4a261);
+    color: white;
+    padding: 10px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(231, 111, 81, 0.3);
+}
+
+.card a:hover {
+    box-shadow: 0 6px 20px rgba(231, 111, 81, 0.45);
+    transform: scale(1.05);
+}
+
+/* Imagen principal del país */
+.imagen-pais {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(38, 70, 83, 0.15);
+}
+
+/* Contenido del paí paneles cálidos */
+.contenido-pais {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 2px 15px rgba(38, 70, 83, 0.08);
+    border-left: 4px solid #2a9d8f;
+}
+
+.contenido-pais p {
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #2f3e46;
+    font-weight: 300;
+}
+
+/* Listas */
+.contenido-pais ul {
+    list-style: none;
+    margin-left: 5px;
+    margin-bottom: 20px;
+}
+
+.contenido-pais ul li {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #2f3e46;
+    font-weight: 300;
+    padding-left: 24px;
+    position: relative;
+}
+
+/* Punto terracota antes de cada item */
+.contenido-pais ul li::before {
+    content: "▸";
+    color: #e76f51;
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Aside (datos curiosos) — fondo arena naranja suave */
+aside {
+    background: linear-gradient(135deg, #fef3e2, #fdebd3);
+    border-left: 5px solid #f4a261;
+    padding: 25px 30px;
+    border-radius: 16px;
+    margin: 35px auto;
+    max-width: 900px;
+    box-shadow: 0 2px 15px rgba(244, 162, 97, 0.12);
+}
+
+aside h3 {
+    color: #e76f51;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+aside ul {
+    list-style: none;
+    margin-left: 5px;
+}
+
+aside ul li {
+    font-size: 0.98rem;
+    margin-bottom: 10px;
+    color: #3d5a50;
+    font-weight: 300;
+    padding-left: 24px;
+    position: relative;
+}
+
+/* Estrella dorada antes de cada dato curioso */
+aside ul li::before {
+    content: "✦";
+    color: #f4a261;
+    position: absolute;
+    left: 0;
+    font-size: 0.75rem;
+    top: 4px;
+}
+
+/* Galería de imágenes */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px 0;
+}
+
+.galeria img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(38, 70, 83, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover suave con sombra teal */
+.galeria img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 25px rgba(42, 157, 143, 0.2);
+}
+
+/* Escala tipográfica (taller) */
+h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+h5 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+h6 {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Tabla comparativa */
+.table-container {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 15px rgba(38, 70, 83, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #2a9d8f;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fcfcfc;
+}
+
+/* Formulario de contacto */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(38, 70, 83, 0.08);
+    border-top: 4px solid #e76f51;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: #264653;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2a9d8f;
+    box-shadow: 0 0 8px rgba(42, 157, 143, 0.2);
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #e76f51, #f4a261);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(231, 111, 81, 0.3);
+}
+
+/* Footer  teal oscuro profundo */
+footer {
+    background-color: #264653;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-col h4 {
+    color: #e9c46a;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2a9d8f;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #e9c46a;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}

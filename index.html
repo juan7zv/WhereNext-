@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Where Next? - Descubre los mejores destinos turísticos del mundo. Japón, Italia, Suiza y Colombia te esperan.">
+    <title>Where Next? - Explora el Mundo</title>
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Encabezado del sitio -->
+    <header>
+        <div class="contenedor">
+            <a href="index.html" class="logo-area">
+                <img src="img/logo.png" alt="Logo Where Next?" class="logo-img">
+                <div class="logo-text">
+                    <h1>Where Next?</h1>
+                    <p>Tu guía de turismo mundial</p>
+                </div>
+            </a>
+            <div class="search-container">
+                <input type="text" id="search-input" class="search-input" placeholder="¿A dónde quieres ir?">
+                <button id="search-btn" class="search-btn">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="nav-active">Inicio</a></li>
+            <li><a href="japon.html">Japón</a></li>
+            <li><a href="italia.html">Italia</a></li>
+            <li><a href="suiza.html">Suiza</a></li>
+            <li><a href="colombia.html">Colombia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Hero: imagen de portada con texto -->
+        <section class="hero">
+            <img src="img/hero.jpg" alt="Paisaje de viaje con playa tropical al atardecer">
+            <!-- Capa oscura con texto encima de la imagen -->
+            <div class="hero-overlay">
+                <h2>Caminando por el Mundo</h2>
+                <p>Una guía honesta para viajeros apasionados. Todo lo que verás aquí son lugares donde he estado, lo
+                    que viví y mis mejores recomendaciones. ¡Se irá actualizando conforme explore nuevos países!</p>
+            </div>
+        </section>
+
+        <!-- De destinos destacados -->
+        <section>
+            <h2>Mis Destinos Favoritos Hasta Ahora</h2>
+            <p
+                style="text-align: center; margin-bottom: 20px; font-size: 1.1rem; color: #5a7a84; max-width: 800px; margin: 0 auto 30px auto; line-height: 1.6;">
+                Esta no es otra guía genérica de turismo. Es mi bitácora personal diseñada para quienes buscan aventuras
+                reales. No te hablaré de lugares imaginarios: cada rincón aquí reseñado lo he recorrido con mi propia
+                mochila.
+            </p>
+
+            <!-- Contenedor de tarjetas con flexbox -->
+            <div class="cards-container">
+
+                <!-- Japón -->
+                <article class="card">
+                    <img src="img/japon.jpg" alt="Templo japonés con flores de cerezo">
+                    <h3>Japón</h3>
+                    <p>Caminar entre los neones de Tokio y la paz absoluta de Kioto me voló la cabeza. Un choque
+                        cultural que tienes que vivir una vez en la vida.</p>
+                    <a href="japon.html">Ver más</a>
+                </article>
+
+                <!-- Italia -->
+                <article class="card">
+                    <img src="img/italia.jpg" alt="Costa de Cinque Terre con casas coloridas">
+                    <h3>Italia</h3>
+                    <p>Nunca olvidaré el sabor de la verdadera pizza napolitana ni los atardeceres mágicos en la costa
+                        de Amalfi. Un país para enamorarse.</p>
+                    <a href="italia.html">Ver más</a>
+                </article>
+
+                <!-- Suiza -->
+                <article class="card">
+                    <img src="img/suiza.jpg" alt="Montañas suizas con lago cristalino">
+                    <h3>Suiza</h3>
+                    <p>Si te gusta la naturaleza imponente, esto es otro nivel. Ver el amanecer frente al majestuoso
+                        Matterhorn fue una de mis mejores experiencias.</p>
+                    <a href="suiza.html">Ver más</a>
+                </article>
+
+                <!-- Colombia -->
+                <article class="card">
+                    <img src="img/colombia.jpg" alt="Calles coloridas de Cartagena, Colombia">
+                    <h3>Colombia</h3>
+                    <p>Mi paso por Colombia estuvo lleno de color, café increíble y la gente más cálida y alegre que he
+                        conocido. Un país que te abraza fuerte.</p>
+                    <a href="colombia.html">Ver más</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Tabla comparativa -->
+        <section class="comparativa">
+            <h2>Comparativa de Destinos</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Destino</th>
+                            <th>Continente</th>
+                            <th>Atracción Principal</th>
+                            <th>Clima Promedio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Japón</td>
+                            <td>Asia</td>
+                            <td>Cultura y Tecnología</td>
+                            <td>Templado</td>
+                        </tr>
+                        <tr>
+                            <td>Italia</td>
+                            <td>Europa</td>
+                            <td>Historia y Gastronomía</td>
+                            <td>Mediterráneo</td>
+                        </tr>
+                        <tr>
+                            <td>Suiza</td>
+                            <td>Europa</td>
+                            <td>Naturaleza y Esquí</td>
+                            <td>Alpino / Frío</td>
+                        </tr>
+                        <tr>
+                            <td>Colombia</td>
+                            <td>América</td>
+                            <td>Biodiversidad y Color</td>
+                            <td>Tropical</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Formulario de Contacto -->
+        <section class="contacto">
+            <h2>Contáctanos</h2>
+            <p style="text-align: center; margin-bottom: 20px; font-size: 1.1rem; color: #5a7a84;">
+                ¿Tienes dudas o sugerencias para nuevos destinos?
+            </p>
+            <form action="#" method="get" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor footer-container">
+            <div class="footer-col">
+                <h4>Where Next?</h4>
+                <p>Tu guía de turismo mundial. Exploramos el mundo para ti y te ofrecemos las mejores guías visuales.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Útiles</h4>
+                <ul>
+                    <li><a href="terminos.html">Términos y condiciones</a></li>
+                    <li><a href="privacidad.html">Política de privacidad</a></li>
+                    <li><a href="faq.html">Preguntas frecuentes</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Where Next? - turismo mundial. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
